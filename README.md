@@ -24,7 +24,7 @@
 
  <h1 align="center">About Me </h1>
     <ul>
-        <li> 🎓 Computer Science student (5th Semester) at Sylhet Polytechnic Institute</li>
+        <li> 🎓 Computer Science student (6th Semester) at Sylhet Govt. Polytechnic Institute</li>
         <li> 📚 Currently learning Web Development & Software Engineering fundamentals</li> 
         <li> 🖥️ Comfortable with HTML, CSS, JavaScript, Python, and  java </li>
         <li> 🔧 Interested in scalable systems, backend logic, and problem solving </li>
@@ -67,16 +67,34 @@
 
 ---
 
-## 📊 GitHub Stats & Streaks
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mithuajs&show_icons=true&theme=tokyonight&hide_border=true)
+<h2 align="center">📊 GitHub Statistics</h2>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mithuajs&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="./assets/overview.dark.svg" width="100%" />
+</p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mithuajs&theme=tokyonight&hide_border=true)
+<h2 align="center">🔥 Contribution & Streak</h2>
 
+<p align="center">
+  <img src="./assets/contributions.dark.svg" width="100%" />
+</p>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mithuajs&theme=tokyo-night) 
+<h2 align="center">💻 Top Languages</h2>
+
+<p align="center">
+  <img src="./assets/languages.dark.svg" width="100%" />
+</p>
+
+<h2 align="center">📈 Activity History</h2>
+
+<p align="center">
+  <img src="./assets/rhythm.dark.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/lifetime.dark.svg" width="100%" />
+</p>
 
 ---
 
